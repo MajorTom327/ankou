@@ -1,0 +1,21 @@
+{
+  "name": "@ankou/pm",
+  "scripts": {
+    "check-types": "bun tsc --noEmit"
+  },
+  "exports": {
+    "./add": "./src/add/index.ts",
+    "./init": "./src/init/index.ts",
+    "./install": "./src/install/index.ts",
+    "./publish": "./src/publish/index.ts"
+  },
+  "dependencies": {
+    "@ankou/config": "workspace:*",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@types/bun": "catalog:",
+    "@types/node": "catalog:",
+    "typescript": "catalog:"
+  }
+}

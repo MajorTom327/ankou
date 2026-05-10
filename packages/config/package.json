@@ -1,0 +1,9 @@
+{
+  "name": "@ankou/config",
+  "exports": {
+    ".": "./src/config.ts"
+  },
+  "dependencies": {
+    "zod": "catalog:"
+  }
+}
